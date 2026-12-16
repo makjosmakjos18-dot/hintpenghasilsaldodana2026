@@ -17,8 +17,8 @@
     },
 
     "native": {
-      "enabled": false,
-      "unitId": "ca-app-pub-6179556445410335/1675712150"
+      "enabled": true,
+      "unitId": "ca-app-pub-4229523564700468/9203892271"
     },
 
     "rewarded": {
@@ -27,8 +27,8 @@
     },
 
     "appOpen": {
-      "enabled": false,
-      "unitId": "ca-app-pub-6179556445410335/4390219411"
+      "enabled": true,
+      "unitId": "ca-app-pub-4229523564700468/4933474776"
     },
 
     "testDevices": [
